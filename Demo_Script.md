@@ -22,9 +22,9 @@
 
 ## Upload ke baad
 
-1. Video ko **unlisted** ya public rakhein aur link README + resume me daalein.
+1. Video ko **unlisted** ya public rakhein aur link README ke **Demo** section me daalein.
 2. Video description me 3 lines: system kya hai, kaunse tests PASS hue, GitHub link.
-3. Resume ke header me chhota line add karein: `Demo: [video link]`
+3. Video ka link README ke **Demo** section me daalein. Resume header me demo link nahi hai (sab placeholders clear kiye gaye hain).
 
 ## Important
 
