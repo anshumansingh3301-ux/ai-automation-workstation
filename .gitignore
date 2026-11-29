@@ -1,0 +1,18 @@
+# Never publish these — they can contain task data, keys or personal files
+logs/
+*.jsonl
+*.enc
+.env
+*.key
+*.pem
+config.toml
+.openinterpreter/
+control-center/data/
+.ai-backups/
+.ai-run/
+.venv/
+__pycache__/
+*.pyc
+*.pdf
+*.docx
+*.mp4
